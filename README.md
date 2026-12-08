@@ -1,4 +1,4 @@
-# <img src="https://i.servimg.com/u/f34/20/32/08/60/apploc12.png" width="32" height="32"> AppLocker Pro Nexus 1.1.0
+# <img src="https://i.servimg.com/u/f34/20/32/08/60/apploc12.png" width="32" height="32"> AppLocker Pro Nexus 1.1.1
 
 > ## 🌐🔒 Administración Remota, Control Móvil vía Telegram y Protección Total para Windows 10 & 11
 >
