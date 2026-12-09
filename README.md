@@ -12,12 +12,14 @@
 
 ---
 
-# 🆕 Novedades en la Versión 1.1.1
+# 🆕 Novedades en v1.1.1
 
-* **📱 Control Remoto desde Celular vía Bot de Telegram:** Administra tus equipos conectados directamente desde tu smartphone utilizando tu propio Bot de Telegram. Ejecuta comandos remotos para bloquear/desbloquear aplicaciones, restringir Internet y consultar el estado de tus clientes sin estar frente al PC Host.
-* **🔄 Verificación Automática de Actualizaciones:** El módulo Host (Servidor) comprueba automáticamente la disponibilidad de nuevas versiones para mantener el sistema actualizado.
-* 🆕 `NUEVO` **⬆️ Actualización Remota del Host:** Actualiza el Host sin estar frente a la PC, ya sea desde Telegram con el comando `/actualizar` (y consulta la versión instalada con `/version`) o desde la aplicación Cliente. El sistema descarga la nueva versión, la verifica, la instala y el Host se reinicia solo. Si usas Telegram, recibirás un aviso cuando termine.
-* **⚡ Mejoras de Rendimiento y Estabilidad:** Optimización en la sincronización entre el Host, los Clientes y el servicio remoto móvil. Además, el actualizador es más confiable: comprueba correctamente las versiones y reintenta la instalación si es necesario.
+- 📱 **Modo Remoto Móvil (Bot de Telegram):** Administra tus equipos clientes directamente desde tu teléfono celular mediante comandos en Telegram.
+- 🔗 **Vinculación directa en el Servidor:** Conecta fácilmente tu token de Bot de Telegram desde la consola de `ALPServidor.exe`.
+- ⚡ **Ejecución de políticas a distancia:** Aplica bloqueos, desbloqueos y restricciones de red en tiempo real sin necesidad de estar frente al PC Host.
+- 🔄 **Verificación automática de actualizaciones:** Comprobación integrada de nuevas versiones del servidor.
+- 🆕 `NUEVO` **⬆️ Actualización remota del Host:** Actualiza el servidor sin estar frente a la PC, desde Telegram con `/actualizar` (consulta la versión instalada con `/version`) o desde la aplicación Cliente. El sistema descarga la nueva versión, la verifica, la instala y el Host se reinicia solo; en Telegram recibes un aviso cuando termina.
+- 🆕 `NUEVO` **🛠️ Actualizador más confiable:** Comparación correcta de versiones y reintentos automáticos durante la instalación.
   
 ---
 
