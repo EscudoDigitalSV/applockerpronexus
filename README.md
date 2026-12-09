@@ -16,7 +16,7 @@
 
 * **📱 Control Remoto desde Celular vía Bot de Telegram:** Administra tus equipos conectados directamente desde tu smartphone utilizando tu propio Bot de Telegram. Ejecuta comandos remotos para bloquear/desbloquear aplicaciones, restringir Internet y consultar el estado de tus clientes sin estar frente al PC Host.
 * **🔄 Verificación Automática de Actualizaciones:** El módulo Host (Servidor) comprueba automáticamente la disponibilidad de nuevas versiones para mantener el sistema actualizado.
-* **⬆️ Actualización Remota del Host:** Actualiza el Host sin estar frente a la PC, ya sea desde Telegram con el comando `/actualizar` (y consulta la versión instalada con `/version`) o desde la aplicación Cliente. El sistema descarga la nueva versión, la verifica, la instala y el Host se reinicia solo. Si usas Telegram, recibirás un aviso cuando termine.
+* 🆕 `NUEVO` **⬆️ Actualización Remota del Host:** Actualiza el Host sin estar frente a la PC, ya sea desde Telegram con el comando `/actualizar` (y consulta la versión instalada con `/version`) o desde la aplicación Cliente. El sistema descarga la nueva versión, la verifica, la instala y el Host se reinicia solo. Si usas Telegram, recibirás un aviso cuando termine.
 * **⚡ Mejoras de Rendimiento y Estabilidad:** Optimización en la sincronización entre el Host, los Clientes y el servicio remoto móvil. Además, el actualizador es más confiable: comprueba correctamente las versiones y reintenta la instalación si es necesario.
   
 ---
